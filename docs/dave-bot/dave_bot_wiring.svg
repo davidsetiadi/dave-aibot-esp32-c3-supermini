@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#1e293b"/></pattern></defs>
+<rect width="1600" height="1000" fill="#0b1120"/><rect width="1600" height="1000" fill="url(#dots)"/>
+<rect x="60" y="38" width="78" height="66" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+<rect x="76" y="58" width="18" height="24" rx="7" fill="#67e8f9"/><rect x="104" y="58" width="18" height="24" rx="7" fill="#67e8f9"/>
+<line x1="99" y1="38" x2="99" y2="24" stroke="#38bdf8" stroke-width="3"/><circle cx="99" cy="20" r="5" fill="#f472b6"/>
+<text x="160" y="84" font-family="Inter, DejaVu Sans, sans-serif" font-size="54" font-weight="800" fill="#f8fafc" letter-spacing="3">DAVE BOT</text>
+<text x="162" y="118" font-family="Inter, DejaVu Sans, sans-serif" font-size="20" fill="#94a3b8">Wiring diagram · ESP32-C3 SuperMini AI voice assistant</text>
+<rect x="1330" y="50" width="210" height="44" rx="22" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+<text x="1435" y="79" font-family="Inter, DejaVu Sans, sans-serif" font-size="18" font-weight="600" fill="#e9d5ff" text-anchor="middle">by David Setiadi</text>
+<rect x="680" y="340" width="240" height="380" rx="20" fill="#1e3a8a" stroke="#3b82f6" stroke-width="3"/>
+<rect x="768" y="318" width="64" height="38" rx="12" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/><rect x="782" y="330" width="36" height="12" rx="6" fill="#334155"/>
+<rect x="775" y="430" width="50" height="50" rx="6" fill="#0b1120" stroke="#475569" stroke-width="2"/>
+<text x="800" y="452" font-family="Inter, DejaVu Sans, sans-serif" font-size="9" font-weight="700" fill="#cbd5e1" text-anchor="middle">ESP32</text><text x="800" y="464" font-family="Inter, DejaVu Sans, sans-serif" font-size="9" font-weight="700" fill="#cbd5e1" text-anchor="middle">C3</text>
+<path d="M745 695 h20 v-14 h20 v14 h20 v-14 h20 v14 h20 v-14 h10" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linejoin="round"/>
+<text x="800" y="302" font-family="Inter, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#93c5fd" text-anchor="middle">ESP32-C3 SuperMini</text>
+<circle cx="705" cy="410" r="7" fill="#0b1120" stroke="#f87171" stroke-width="3"/>
+<text x="721" y="415" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="start">5V</text>
+<circle cx="705" cy="446" r="7" fill="#0b1120" stroke="#cbd5e1" stroke-width="3"/>
+<text x="721" y="451" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="start">GND</text>
+<circle cx="705" cy="482" r="7" fill="#0b1120" stroke="#fb923c" stroke-width="3"/>
+<text x="721" y="487" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="start">3V3</text>
+<circle cx="705" cy="518" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="721" y="523" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="start">GPIO4</text>
+<circle cx="705" cy="554" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="721" y="559" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="start">GPIO3</text>
+<circle cx="705" cy="590" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="721" y="595" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="start">GPIO2</text>
+<circle cx="705" cy="626" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="721" y="631" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="start">GPIO1</text>
+<circle cx="705" cy="662" r="7" fill="#0b1120" stroke="#64748b" stroke-width="3"/>
+<text x="721" y="667" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#64748b" text-anchor="start">GPIO0</text>
+<circle cx="895" cy="410" r="7" fill="#0b1120" stroke="#64748b" stroke-width="3"/>
+<text x="879" y="415" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#64748b" text-anchor="end">GPIO5</text>
+<circle cx="895" cy="446" r="7" fill="#0b1120" stroke="#64748b" stroke-width="3"/>
+<text x="879" y="451" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#64748b" text-anchor="end">GPIO6</text>
+<circle cx="895" cy="482" r="7" fill="#0b1120" stroke="#64748b" stroke-width="3"/>
+<text x="879" y="487" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#64748b" text-anchor="end">GPIO7</text>
+<circle cx="895" cy="518" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="879" y="523" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="end">GPIO8</text>
+<circle cx="895" cy="554" r="7" fill="#0b1120" stroke="#64748b" stroke-width="3"/>
+<text x="879" y="559" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#64748b" text-anchor="end">GPIO9</text>
+<circle cx="895" cy="590" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="879" y="595" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="end">GPIO10</text>
+<circle cx="895" cy="626" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="879" y="631" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="end">GPIO20</text>
+<circle cx="895" cy="662" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="879" y="667" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" font-weight="600" fill="#f8fafc" text-anchor="end">GPIO21</text>
+<rect x="250" y="160" width="220" height="100" rx="16" fill="#b91c1c" stroke="#f87171" stroke-width="2"/>
+<circle cx="320" cy="210" r="34" fill="#ef4444" stroke="#fecaca" stroke-width="3"/><circle cx="320" cy="210" r="14" fill="none" stroke="#fecaca" stroke-width="2"/>
+<circle cx="455" cy="210" r="7" fill="#0b1120" stroke="#a78bfa" stroke-width="3"/>
+<text x="440" y="215" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="end">SIG</text>
+<text x="250" y="146" font-family="Inter, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#f8fafc" text-anchor="start">Sensor sentuh TTP223</text>
+<text x="250" y="284" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#94a3b8" text-anchor="start">VCC 3.3V · GND</text>
+<circle cx="110" cy="395" r="58" fill="#111827" stroke="#475569" stroke-width="4"/><circle cx="110" cy="395" r="40" fill="#1f2937" stroke="#334155" stroke-width="3"/><circle cx="110" cy="395" r="16" fill="#374151"/>
+<text x="110" y="480" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#94a3b8" text-anchor="middle">Speaker 4–8Ω</text>
+<rect x="230" y="335" width="260" height="120" rx="16" fill="#6d28d9" stroke="#a78bfa" stroke-width="2"/>
+<rect x="300" y="375" width="40" height="40" rx="5" fill="#0b1120"/>
+<circle cx="475" cy="365" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="460" y="370" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="end">DIN</text>
+<circle cx="475" cy="395" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="460" y="400" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="end">BCLK</text>
+<circle cx="475" cy="425" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="460" y="430" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="end">LRC</text>
+<circle cx="245" cy="380" r="7" fill="#0b1120" stroke="#f87171" stroke-width="3"/>
+<circle cx="245" cy="410" r="7" fill="#0b1120" stroke="#cbd5e1" stroke-width="3"/>
+<text x="260" y="385" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="start">+</text>
+<text x="260" y="415" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="start">−</text>
+<path d="M238 380 C200 380 200 382 168 384" fill="none" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/>
+<path d="M238 410 C200 410 200 406 168 404" fill="none" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+<text x="230" y="322" font-family="Inter, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#f8fafc" text-anchor="start">Amplifier MAX98357A</text>
+<text x="230" y="480" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#94a3b8" text-anchor="start">VIN 5V · GND</text>
+<rect x="230" y="570" width="260" height="160" rx="40" fill="#065f46" stroke="#34d399" stroke-width="2"/>
+<circle cx="320" cy="650" r="34" fill="#cbd5e1" stroke="#94a3b8" stroke-width="3"/><circle cx="320" cy="650" r="8" fill="#334155"/>
+<circle cx="475" cy="600" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="460" y="605" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="end">SCK</text>
+<circle cx="475" cy="630" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="460" y="635" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="end">WS</text>
+<circle cx="475" cy="660" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="460" y="665" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="end">SD</text>
+<circle cx="475" cy="690" r="7" fill="#0b1120" stroke="#cbd5e1" stroke-width="3"/>
+<text x="460" y="695" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="end">L/R</text>
+<text x="230" y="556" font-family="Inter, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#f8fafc" text-anchor="start">Mikrofon INMP441</text>
+<text x="230" y="756" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#94a3b8" text-anchor="start">VDD 3.3V · GND · L/R → GND</text>
+<rect x="1150" y="170" width="150" height="110" rx="14" fill="#1f2937" stroke="#64748b" stroke-width="2"/>
+<rect x="1180" y="190" width="90" height="70" rx="10" fill="#374151"/><circle cx="1225" cy="225" r="24" fill="#f59e0b" stroke="#fde68a" stroke-width="3"/>
+<circle cx="1165" cy="225" r="7" fill="#0b1120" stroke="#94a3b8" stroke-width="3"/>
+<text x="1150" y="156" font-family="Inter, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#f8fafc" text-anchor="start">Tombol aksi</text>
+<text x="1150" y="304" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#94a3b8" text-anchor="start">Kaki lain → GND</text>
+<rect x="1130" y="390" width="320" height="180" rx="16" fill="#1d4ed8" stroke="#60a5fa" stroke-width="2"/>
+<rect x="1215" y="408" width="215" height="144" rx="8" fill="#020617" stroke="#334155" stroke-width="2"/>
+<rect x="1252" y="432" width="56" height="62" rx="20" fill="#67e8f9"/><rect x="1338" y="432" width="56" height="62" rx="20" fill="#67e8f9"/>
+<text x="1322" y="532" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="600" fill="#67e8f9" text-anchor="middle">David Setiadi</text>
+<circle cx="1145" cy="420" r="7" fill="#0b1120" stroke="#cbd5e1" stroke-width="3"/>
+<text x="1161" y="425" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="start">GND</text>
+<circle cx="1145" cy="450" r="7" fill="#0b1120" stroke="#fb923c" stroke-width="3"/>
+<text x="1161" y="455" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="start">VCC</text>
+<circle cx="1145" cy="480" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="1161" y="485" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="start">SCL</text>
+<circle cx="1145" cy="510" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="1161" y="515" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" fill="#f8fafc" text-anchor="start">SDA</text>
+<text x="1130" y="376" font-family="Inter, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#f8fafc" text-anchor="start">Layar OLED SSD1306 0.96&quot;</text>
+<text x="1130" y="596" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#94a3b8" text-anchor="start">128×64 I2C · VCC 3.3V</text>
+<path d="M455 210 C580.0 210 580.0 518 705 518" fill="none" stroke="#020617" stroke-width="10" stroke-linecap="round"/>
+<path d="M455 210 C580.0 210 580.0 518 705 518" fill="none" stroke="#a78bfa" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M475 365 C590.0 365 590.0 554 705 554" fill="none" stroke="#020617" stroke-width="10" stroke-linecap="round"/>
+<path d="M475 365 C590.0 365 590.0 554 705 554" fill="none" stroke="#fb7185" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M475 395 C590.0 395 590.0 590 705 590" fill="none" stroke="#020617" stroke-width="10" stroke-linecap="round"/>
+<path d="M475 395 C590.0 395 590.0 590 705 590" fill="none" stroke="#f97316" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M475 425 C590.0 425 590.0 626 705 626" fill="none" stroke="#020617" stroke-width="10" stroke-linecap="round"/>
+<path d="M475 425 C590.0 425 590.0 626 705 626" fill="none" stroke="#facc15" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M475 600 C590.0 600 590.0 590 705 590" fill="none" stroke="#020617" stroke-width="10" stroke-linecap="round"/>
+<path d="M475 600 C590.0 600 590.0 590 705 590" fill="none" stroke="#f97316" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M475 630 C590.0 630 590.0 626 705 626" fill="none" stroke="#020617" stroke-width="10" stroke-linecap="round"/>
+<path d="M475 630 C590.0 630 590.0 626 705 626" fill="none" stroke="#facc15" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M475 660 C560 660 560 790 650 790 L950 790 C1010 790 1010 518 895 518" fill="none" stroke="#020617" stroke-width="10" stroke-linecap="round"/>
+<path d="M475 660 C560 660 560 790 650 790 L950 790 C1010 790 1010 518 895 518" fill="none" stroke="#f472b6" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M1165 225 C1030.0 225 1030.0 590 895 590" fill="none" stroke="#020617" stroke-width="10" stroke-linecap="round"/>
+<path d="M1165 225 C1030.0 225 1030.0 590 895 590" fill="none" stroke="#94a3b8" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M1145 480 C1020.0 480 1020.0 626 895 626" fill="none" stroke="#020617" stroke-width="10" stroke-linecap="round"/>
+<path d="M1145 480 C1020.0 480 1020.0 626 895 626" fill="none" stroke="#38bdf8" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M1145 510 C1020.0 510 1020.0 662 895 662" fill="none" stroke="#020617" stroke-width="10" stroke-linecap="round"/>
+<path d="M1145 510 C1020.0 510 1020.0 662 895 662" fill="none" stroke="#22d3ee" stroke-width="5.5" stroke-linecap="round"/>
+<circle cx="895" cy="518" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="705" cy="590" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="895" cy="590" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="705" cy="554" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="705" cy="626" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="705" cy="518" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="895" cy="662" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="895" cy="626" r="7" fill="#0b1120" stroke="#fbbf24" stroke-width="3"/>
+<text x="800" y="760" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#94a3b8" text-anchor="middle">Daya: USB-C 5V</text>
+<rect x="60" y="830" width="1480" height="130" rx="18" fill="#111827" stroke="#1e293b" stroke-width="2"/>
+<line x1="90" y1="868" x2="124" y2="868" stroke="#22d3ee" stroke-width="6" stroke-linecap="round"/>
+<text x="134" y="874" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#e2e8f0">SDA (I2C)</text>
+<line x1="270" y1="868" x2="304" y2="868" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
+<text x="314" y="874" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#e2e8f0">SCL (I2C)</text>
+<line x1="450" y1="868" x2="484" y2="868" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+<text x="494" y="874" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#e2e8f0">BCLK / SCK</text>
+<line x1="630" y1="868" x2="664" y2="868" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<text x="674" y="874" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#e2e8f0">LRC / WS</text>
+<line x1="810" y1="868" x2="844" y2="868" stroke="#fb7185" stroke-width="6" stroke-linecap="round"/>
+<text x="854" y="874" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#e2e8f0">DIN speaker</text>
+<line x1="990" y1="868" x2="1024" y2="868" stroke="#f472b6" stroke-width="6" stroke-linecap="round"/>
+<text x="1034" y="874" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#e2e8f0">SD mic</text>
+<line x1="1170" y1="868" x2="1204" y2="868" stroke="#a78bfa" stroke-width="6" stroke-linecap="round"/>
+<text x="1214" y="874" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#e2e8f0">Sensor sentuh</text>
+<line x1="1350" y1="868" x2="1384" y2="868" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+<text x="1394" y="874" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#e2e8f0">Tombol</text>
+<text x="90" y="912" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#cbd5e1"><tspan fill="#f87171" font-weight="700">5V</tspan> → VIN MAX98357A   ·   <tspan fill="#fb923c" font-weight="700">3V3</tspan> → OLED, INMP441, TTP223   ·   <tspan fill="#e2e8f0" font-weight="700">GND</tspan> → semua modul (disatukan)</text>
+<text x="90" y="940" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" fill="#64748b">BCLK dan WS dipakai bersama oleh mic dan amplifier (ESP32-C3 hanya punya satu I2S). Cek ulang label pin pada board Anda sebelum menyolder.</text>
+</svg>

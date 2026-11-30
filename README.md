@@ -4,6 +4,8 @@ Asisten suara AI berbasis **ESP32-C3 SuperMini**, dimodifikasi dari
 [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) (lisensi MIT, lihat `LICENSE`).
 Repo ini hanya berisi bagian yang dibutuhkan untuk board Dave Bot.
 
+**Baru mulai? Ikuti [TUTORIAL.md](TUTORIAL.md)** — langkah lengkap dari belanja komponen sampai bot bisa diajak ngobrol.
+
 ![Wiring Dave Bot](docs/dave-bot/dave_bot_wiring.png)
 
 ## Komponen & wiring
